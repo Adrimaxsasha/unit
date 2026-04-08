@@ -30,3 +30,12 @@ Thumbs.db
 
 # misc
 *.tsbuildinfo
+
+# MongoDB Memory Server cache
+node_modules/.cache/mongodb-memory-server/
+.cache/mongodb-memory-server/
+
+# Test artifacts
+test-results/
+.coverage/
+jest-*.json
